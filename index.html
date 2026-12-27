@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
 <meta charset="UTF-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'mw_lang':'el'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Μνήμη &amp; Σοφία</title>
 <link rel="manifest" href="manifest.json">
@@ -1648,7 +1649,7 @@
     ]
   };
 
-  var currentLang = /^el/i.test(navigator.language || 'el') ? 'el' : 'en'; // 13-10-2026: γλώσσα επισκέπτη / visitor's language
+  var currentLang = 'el'; // 27-12-2026: πρώτα ελληνικά
   try {
     var savedLang = localStorage.getItem('mw_lang');
     if (savedLang === 'el' || savedLang === 'en') currentLang = savedLang;
